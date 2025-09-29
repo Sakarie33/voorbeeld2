@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Gijs Smets">
+    <meta name="copyright" content="Gijs Smets">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="faviconBig.ico">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Verschillende manieren om om te gaan met afbeeldingen</h1>
+
+    <h2>Manier 1</h2>
+    <p>Mijn favoriete dier:</p>
+    <p>
+        <img src="https://images.pexels.com/photos/2220336/pexels-photo-2220336.jpeg?" alt="Een foto van meerdere stokstaarten." title="stokstaartje" width="639" height="360">
+    </p>
+
+    <h2>Manier 2</h2>
+    <figure>
+        <img src="https://images.pexels.com/photos/45170/kittens-cat-cat-puppy-rush-45170.jpeg?" alt="Een foto van meerdere stokstaarten." title="stokstaartje" width="639" height="360">
+        <img src="../images/cat1.jpg" alt="Een foto van een kat" width="640" height="959">
+        <figcaption>Kat</figcaption>
+    </figure>
+
+    <h2>Manier 3</h2>
+    <p>prachtige koe</p>
+    <figure>
+        <img src="https://images.pexels.com/photos/422218/pexels-photo-422218.jpeg?w=640" alt="Een hond buiten in het gras.">
+    </figure>
+    
+    <h2>Manier 4</h2>
+    <p>SVG's: Scalable Vector Graphics</p>
+
+    <h3>Kruis (lijnen)</h3>
+    <svg width="100" height="100">
+        <line x1="0" y1="0" x2="100" y2="100" stroke="red" stroke-width="2"/>
+        <line x1="100" y1="0" x2="0" y2="100" stroke="blue" stroke-width="2"/>
+    </svg>
+
+    <h3>Cirkel</h3>
+    <svg width="100" height="100">
+        <circle cx="50" cy="50" r="50" fill="blue" />
+    </svg>
+
+    <h3>Cirkel met rand</h3>
+    <svg width="100" height="100">
+        <circle cx="50" cy="50" r="20" fill="yellow" stroke="black" stroke-width="3"/>
+    </svg>
+
+    <h3>Rechthoek</h3>
+    <svg width="100" height="100">
+        <rect x="10" y="10" width="80" height="80" fill="orange" />
+    </svg>
+
+    <h3>Veelhoeken</h3>
+    <svg width="200" height="200">
+        <polygon points="0,0 0,200 100,200" fill="red"/>
+        <polygon points="100,0 100,200 200,200" fill="green" />
+    </svg>
+        
+    <h3>Ellips</h3>
+    <svg width="200" height="120">
+        <ellipse cx="100" cy="60" rx="80" ry="40" fill="yellow" stroke="black"/>
+    </svg>
+
+    <h3>Combinatie</h3>
+    <svg width="400" height="250">
+        <!-- Kruis -->
+        <line x1="0" y1="0" x2="100" y2="100" stroke="red" stroke-width="2"/>
+        <line x1="100" y1="0" x2="0" y2="100" stroke="blue" stroke-width="2"/>
+
+        <!-- Cirkel -->
+        <circle cx="180" cy="50" r="40" fill="blue"/>
+
+        <!-- Rechthoek -->
+        <rect x="250" y="10" width="80" height="80" fill="orange"/>
+
+        <!-- Veelhoeken -->
+        <polygon points="10,150 10,240 80,240" fill="red"/>
+        <polygon points="80,150 80,240 150,240" fill="green"/>
+
+        <!-- Ellips -->
+        <ellipse cx="280" cy="180" rx="70" ry="40" fill="yellow" stroke="black"/>
+    </svg>
+</body>
+</html>
